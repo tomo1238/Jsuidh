@@ -1,9 +1,8 @@
 {
-  "name": "Browser",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  "build": {
+    "dockerfile": "Dockerfile"
   },
-  "forwardPorts": [3000],
-  "postStartCommand": "docker start browser || docker run -d --name=browser -p 3000:3000 --shm-size=256m -e LC_ALL=ja_JP.UTF-8 lscr.io/linuxserver/firefox:latest"
+  "forwardPorts": [
+    3000
+  ]
 }
